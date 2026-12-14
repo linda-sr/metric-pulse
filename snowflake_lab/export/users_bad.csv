@@ -1,0 +1,3 @@
+user_id,email,signup_date,country
+999998,good@example.com,2026-01-15,US
+999999,bad@example.com,not-a-date,US

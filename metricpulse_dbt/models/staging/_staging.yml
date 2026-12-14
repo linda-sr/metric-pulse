@@ -1,13 +1,13 @@
 version: 2
-
 sources:
   - name: raw_staging
-    schema: raw_staging
+    schema: "{{ 'RAW' if target.type == 'snowflake' else 'raw_staging' }}"
     tables:
       - name: plans
       - name: users
       - name: subscriptions
       - name: clickstream
+        identifier: "{{ 'clickstream_raw' if target.type == 'snowflake' else 'clickstream' }}"
 
 models:
   - name: stg_users

@@ -11,3 +11,14 @@ metricpulse_dbt:
       schema: dbt_dev
       threads: 4
       sslmode: require
+    
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: DATA_ENGINEER
+      warehouse: LOAD_WH
+      database: METRICPULSE_DB
+      schema: ANALYTICS
+      threads: 4

@@ -9,7 +9,7 @@ cleaned as (
     select
         plan_id::integer                as plan_id,
         lower(trim(plan_name))          as plan_name,
-        monthly_price::numeric          as monthly_price
+        monthly_price::numeric(10,2)    as monthly_price
 
     from source
 
